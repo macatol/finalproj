@@ -1,0 +1,165 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #2c2c2c, #5f5f5f);
+    line-height: 1.7;
+    color: #333;
+}
+
+/* Navigation */
+nav {
+    position: sticky;
+    top: 0;
+    background: #151616;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    transition: background 0.3s, color 0.3s;
+    border-radius: 6px;
+}
+
+nav ul li a:hover {
+    background: #f5e1e1;
+    color: #151616;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #151616, #2c3e50);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 40px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 17px;
+    opacity: 0.9;
+}
+
+/* Sections */
+section {
+    background: #fdf0f0;
+    margin: 30px auto;
+    padding: 30px;
+    max-width: 950px;
+    border-radius: 15px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+section:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Profile Image */
+img {
+    width: 170px;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+    border: 6px solid #2c3e50;
+    transition: transform 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Headings */
+h2 {
+    color: #2c3e50;
+    border-left: 6px solid #2c3e50;
+    padding-left: 10px;
+}
+
+h3 {
+    color: #34495e;
+    margin-top: 25px;
+}
+
+/* Text */
+p {
+    text-align: justify;
+    margin-top: 10px;
+}
+
+/* Lists */
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    padding: 6px 0;
+}
+
+/* Project Titles */
+#projects h3 {
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #151616;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    section {
+        margin: 20px;
+        padding: 25px;
+    }
+
+    img {
+        width: 140px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+}
+
